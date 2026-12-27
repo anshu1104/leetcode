@@ -1,0 +1,8 @@
+{
+  "id": 3545,
+  "title": "Minimum Deletions for At Most K Distinct Characters",
+  "topic": "Greedy",
+  "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+  "difficulty": "Easy",
+  "extension": "java"
+}

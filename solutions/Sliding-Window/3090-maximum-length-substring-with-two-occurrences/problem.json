@@ -1,0 +1,8 @@
+{
+  "id": 3090,
+  "title": "Maximum Length Substring With Two Occurrences",
+  "topic": "Sliding-Window",
+  "slug": "maximum-length-substring-with-two-occurrences",
+  "difficulty": "Easy",
+  "extension": "java"
+}

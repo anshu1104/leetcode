@@ -1,0 +1,8 @@
+{
+  "id": 1984,
+  "title": "Minimum Difference Between Highest and Lowest of K Scores",
+  "topic": "Sliding-Window",
+  "slug": "minimum-difference-between-highest-and-lowest-of-k-scores",
+  "difficulty": "Easy",
+  "extension": "java"
+}

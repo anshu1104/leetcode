@@ -1,0 +1,8 @@
+{
+  "id": 128,
+  "title": "Longest Consecutive Sequence",
+  "topic": "Union-Find",
+  "slug": "longest-consecutive-sequence",
+  "difficulty": "Medium",
+  "extension": "java"
+}

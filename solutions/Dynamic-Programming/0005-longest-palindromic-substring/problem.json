@@ -1,0 +1,8 @@
+{
+  "id": 5,
+  "title": "Longest Palindromic Substring",
+  "topic": "Dynamic-Programming",
+  "slug": "longest-palindromic-substring",
+  "difficulty": "Medium",
+  "extension": "java"
+}

@@ -1,0 +1,8 @@
+{
+  "id": 2104,
+  "title": "Sum of Subarray Ranges",
+  "topic": "Monotonic-Stack",
+  "slug": "sum-of-subarray-ranges",
+  "difficulty": "Medium",
+  "extension": "java"
+}

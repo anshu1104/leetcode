@@ -1,0 +1,8 @@
+{
+  "id": 973,
+  "title": "K Closest Points to Origin",
+  "topic": "Heap",
+  "slug": "k-closest-points-to-origin",
+  "difficulty": "Medium",
+  "extension": "java"
+}

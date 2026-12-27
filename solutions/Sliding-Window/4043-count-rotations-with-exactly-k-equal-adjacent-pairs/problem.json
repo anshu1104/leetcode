@@ -1,0 +1,8 @@
+{
+  "id": 4043,
+  "title": "Count Rotations With Exactly K Equal Adjacent Pairs",
+  "topic": "Sliding-Window",
+  "slug": "count-rotations-with-exactly-k-equal-adjacent-pairs",
+  "difficulty": "Easy",
+  "extension": "java"
+}

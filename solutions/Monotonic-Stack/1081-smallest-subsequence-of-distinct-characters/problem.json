@@ -1,0 +1,8 @@
+{
+  "id": 1081,
+  "title": "Smallest Subsequence of Distinct Characters",
+  "topic": "Monotonic-Stack",
+  "slug": "smallest-subsequence-of-distinct-characters",
+  "difficulty": "Medium",
+  "extension": "java"
+}

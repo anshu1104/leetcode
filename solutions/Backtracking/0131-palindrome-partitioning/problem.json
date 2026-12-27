@@ -1,0 +1,8 @@
+{
+  "id": 131,
+  "title": "Palindrome Partitioning",
+  "topic": "Backtracking",
+  "slug": "palindrome-partitioning",
+  "difficulty": "Medium",
+  "extension": "java"
+}

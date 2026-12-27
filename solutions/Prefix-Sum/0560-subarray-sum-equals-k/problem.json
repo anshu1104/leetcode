@@ -1,0 +1,8 @@
+{
+  "id": 560,
+  "title": "Subarray Sum Equals K",
+  "topic": "Prefix-Sum",
+  "slug": "subarray-sum-equals-k",
+  "difficulty": "Medium",
+  "extension": "java"
+}

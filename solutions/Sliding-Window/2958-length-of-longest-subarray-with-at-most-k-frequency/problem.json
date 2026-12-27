@@ -1,0 +1,8 @@
+{
+  "id": 2958,
+  "title": "Length of Longest Subarray With at Most K Frequency",
+  "topic": "Sliding-Window",
+  "slug": "length-of-longest-subarray-with-at-most-k-frequency",
+  "difficulty": "Medium",
+  "extension": "java"
+}
