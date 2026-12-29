@@ -7,7 +7,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 ## Browse by topic
 
 <!-- index:start -->
-**334 problems archived** · 163 Easy · 142 Medium · 29 Hard
+**335 problems archived** · 163 Easy · 143 Medium · 29 Hard
 
 ### Array (8)
 
@@ -41,7 +41,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 1415 | [The k-th Lexicographical String of All Happy Strings of Length n](https://leetcode.com/problems/the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium | [Code](solutions/Backtracking/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/Solution.java) |
 | 3348 | [Smallest Divisible Digit Product II](https://leetcode.com/problems/smallest-divisible-digit-product-ii/) | Hard | [Code](solutions/Backtracking/3348-smallest-divisible-digit-product-ii/Solution.java) |
 
-### Binary Search (24)
+### Binary Search (25)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
@@ -56,6 +56,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | Easy | [Code](solutions/Binary-Search/0374-guess-number-higher-or-lower/Solution.java) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [Code](solutions/Binary-Search/0704-binary-search/Solution.java) |
 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Easy | [Code](solutions/Binary-Search/0744-find-smallest-letter-greater-than-target/Solution.java) |
+| 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | [Code](solutions/Binary-Search/0875-koko-eating-bananas/Solution.java) |
 | 1011 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | [Code](solutions/Binary-Search/1011-capacity-to-ship-packages-within-d-days/Solution.java) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | [Code](solutions/Binary-Search/1201-ugly-number-iii/Solution.java) |
 | 1855 | [Maximum Distance Between a Pair of Values](https://leetcode.com/problems/maximum-distance-between-a-pair-of-values/) | Medium | [Code](solutions/Binary-Search/1855-maximum-distance-between-a-pair-of-values/Solution.java) |
