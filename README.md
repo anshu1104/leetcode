@@ -7,7 +7,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 ## Browse by topic
 
 <!-- index:start -->
-**333 problems archived** · 162 Easy · 142 Medium · 29 Hard
+**334 problems archived** · 163 Easy · 142 Medium · 29 Hard
 
 ### Array (8)
 
@@ -379,7 +379,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 |---:|:---|:---|:---|
 | 4153 | [Maximum Reachable Level](https://leetcode.com/problems/maximum-reachable-level/) | Easy | [Code](solutions/Simulation/4153-maximum-reachable-level/Solution.java) |
 
-### Sliding Window (10)
+### Sliding Window (11)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
@@ -389,6 +389,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Code](solutions/Sliding-Window/0904-fruit-into-baskets/Solution.java) |
 | 1358 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) | Medium | [Code](solutions/Sliding-Window/1358-number-of-substrings-containing-all-three-characters/Solution.java) |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy | [Code](solutions/Sliding-Window/1984-minimum-difference-between-highest-and-lowest-of-k-scores/Solution.java) |
+| 2379 | [Minimum Recolors to Get K Consecutive Black Blocks](https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy | [Code](solutions/Sliding-Window/2379-minimum-recolors-to-get-k-consecutive-black-blocks/Solution.java) |
 | 2904 | [Shortest and Lexicographically Smallest Beautiful String](https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string/) | Medium | [Code](solutions/Sliding-Window/2904-shortest-and-lexicographically-smallest-beautiful-string/Solution.java) |
 | 2958 | [Length of Longest Subarray With at Most K Frequency](https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency/) | Medium | [Code](solutions/Sliding-Window/2958-length-of-longest-subarray-with-at-most-k-frequency/Solution.java) |
 | 3090 | [Maximum Length Substring With Two Occurrences](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/) | Easy | [Code](solutions/Sliding-Window/3090-maximum-length-substring-with-two-occurrences/Solution.java) |

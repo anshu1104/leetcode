@@ -1,0 +1,8 @@
+{
+  "id": 2379,
+  "title": "Minimum Recolors to Get K Consecutive Black Blocks",
+  "topic": "Sliding-Window",
+  "slug": "minimum-recolors-to-get-k-consecutive-black-blocks",
+  "difficulty": "Easy",
+  "extension": "java"
+}
