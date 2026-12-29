@@ -7,7 +7,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 ## Browse by topic
 
 <!-- index:start -->
-**332 problems archived** · 161 Easy · 142 Medium · 29 Hard
+**333 problems archived** · 162 Easy · 142 Medium · 29 Hard
 
 ### Array (8)
 
@@ -282,7 +282,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Medium | [Code](solutions/Linked-List/2095-delete-the-middle-node-of-a-linked-list/Solution.java) |
 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | Medium | [Code](solutions/Linked-List/2130-maximum-twin-sum-of-a-linked-list/Solution.java) |
 
-### Math (24)
+### Math (25)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
@@ -290,6 +290,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [Code](solutions/Math/0009-palindrome-number/Solution.java) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | [Code](solutions/Math/0066-plus-one/Solution.java) |
 | 263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | [Code](solutions/Math/0263-ugly-number/Solution.java) |
+| 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | Easy | [Code](solutions/Math/0292-nim-game/Solution.java) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | [Code](solutions/Math/0319-bulb-switcher/Solution.java) |
 | 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | Easy | [Code](solutions/Math/0989-add-to-array-form-of-integer/Solution.java) |
 | 1317 | [Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy | [Code](solutions/Math/1317-convert-integer-to-the-sum-of-two-no-zero-integers/Solution.java) |
