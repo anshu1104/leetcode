@@ -7,7 +7,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 ## Browse by topic
 
 <!-- index:start -->
-**330 problems archived** · 159 Easy · 142 Medium · 29 Hard
+**332 problems archived** · 161 Easy · 142 Medium · 29 Hard
 
 ### Array (8)
 
@@ -338,13 +338,14 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Easy | [Code](solutions/Number-Theory/1979-find-greatest-common-divisor-of-array/Solution.java) |
 | 3658 | [GCD of Odd and Even Sums](https://leetcode.com/problems/gcd-of-odd-and-even-sums/) | Easy | [Code](solutions/Number-Theory/3658-gcd-of-odd-and-even-sums/Solution.java) |
 
-### Prefix Sum (13)
+### Prefix Sum (14)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [Code](solutions/Prefix-Sum/0238-product-of-array-except-self/Solution.java) |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | [Code](solutions/Prefix-Sum/0560-subarray-sum-equals-k/Solution.java) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Code](solutions/Prefix-Sum/0724-find-pivot-index/Solution.java) |
+| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [Code](solutions/Prefix-Sum/1480-running-sum-of-1d-array/Solution.java) |
 | 1674 | [Minimum Moves to Make Array Complementary](https://leetcode.com/problems/minimum-moves-to-make-array-complementary/) | Medium | [Code](solutions/Prefix-Sum/1674-minimum-moves-to-make-array-complementary/Solution.java) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Easy | [Code](solutions/Prefix-Sum/1732-find-the-highest-altitude/Solution.java) |
 | 1991 | [Find the Middle Index in Array](https://leetcode.com/problems/find-the-middle-index-in-array/) | Easy | [Code](solutions/Prefix-Sum/1991-find-the-middle-index-in-array/Solution.java) |
@@ -377,12 +378,13 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 |---:|:---|:---|:---|
 | 4153 | [Maximum Reachable Level](https://leetcode.com/problems/maximum-reachable-level/) | Easy | [Code](solutions/Simulation/4153-maximum-reachable-level/Solution.java) |
 
-### Sliding Window (9)
+### Sliding Window (10)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [Code](solutions/Sliding-Window/0003-longest-substring-without-repeating-characters/Solution.java) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | [Code](solutions/Sliding-Window/0219-contains-duplicate-ii/Solution.java) |
+| 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [Code](solutions/Sliding-Window/0643-maximum-average-subarray-i/Solution.java) |
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Code](solutions/Sliding-Window/0904-fruit-into-baskets/Solution.java) |
 | 1358 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) | Medium | [Code](solutions/Sliding-Window/1358-number-of-substrings-containing-all-three-characters/Solution.java) |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy | [Code](solutions/Sliding-Window/1984-minimum-difference-between-highest-and-lowest-of-k-scores/Solution.java) |
