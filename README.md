@@ -7,7 +7,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 ## Browse by topic
 
 <!-- index:start -->
-**337 problems archived** · 165 Easy · 143 Medium · 29 Hard
+**339 problems archived** · 166 Easy · 144 Medium · 29 Hard
 
 ### Array (8)
 
@@ -22,7 +22,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i/) | Easy | [Code](solutions/Array/4020-elevator-requests-i/Solution.java) |
 | 4062 | [Transform Array Using Pair Operations](https://leetcode.com/problems/transform-array-using-pair-operations/) | Medium | [Code](solutions/Array/4062-transform-array-using-pair-operations/Solution.java) |
 
-### Backtracking (14)
+### Backtracking (15)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
@@ -34,6 +34,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Medium | [Code](solutions/Backtracking/0047-permutations-ii/Solution.java) |
 | 77 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | [Code](solutions/Backtracking/0077-combinations/Solution.java) |
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | [Code](solutions/Backtracking/0078-subsets/Solution.java) |
+| 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | [Code](solutions/Backtracking/0090-subsets-ii/Solution.java) |
 | 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | [Code](solutions/Backtracking/0131-palindrome-partitioning/Solution.java) |
 | 216 | [Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | Medium | [Code](solutions/Backtracking/0216-combination-sum-iii/Solution.java) |
 | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium | [Code](solutions/Backtracking/0494-target-sum/Solution.java) |
@@ -208,7 +209,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 3689 | [Maximum Total Subarray Value I](https://leetcode.com/problems/maximum-total-subarray-value-i/) | Medium | [Code](solutions/Greedy/3689-maximum-total-subarray-value-i/Solution.java) |
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | Medium | [Code](solutions/Greedy/3720-lexicographically-smallest-permutation-greater-than-target/Solution.java) |
 
-### Hash Table (36)
+### Hash Table (37)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
@@ -233,6 +234,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 1636 | [Sort Array by Increasing Frequency](https://leetcode.com/problems/sort-array-by-increasing-frequency/) | Easy | [Code](solutions/Hash-Table/1636-sort-array-by-increasing-frequency/Solution.java) |
 | 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | [Code](solutions/Hash-Table/1796-second-largest-digit-in-a-string/Solution.java) |
 | 1935 | [Maximum Number of Words You Can Type](https://leetcode.com/problems/maximum-number-of-words-you-can-type/) | Easy | [Code](solutions/Hash-Table/1935-maximum-number-of-words-you-can-type/Solution.java) |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | [Code](solutions/Hash-Table/2053-kth-distinct-string-in-an-array/Solution.java) |
 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/) | Easy | [Code](solutions/Hash-Table/2784-check-if-array-is-good/Solution.java) |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy | [Code](solutions/Hash-Table/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/Solution.java) |
 | 3020 | [Find the Maximum Number of Elements in Subset](https://leetcode.com/problems/find-the-maximum-number-of-elements-in-subset/) | Medium | [Code](solutions/Hash-Table/3020-find-the-maximum-number-of-elements-in-subset/Solution.java) |
