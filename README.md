@@ -7,7 +7,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 ## Browse by topic
 
 <!-- index:start -->
-**335 problems archived** · 163 Easy · 143 Medium · 29 Hard
+**336 problems archived** · 164 Easy · 143 Medium · 29 Hard
 
 ### Array (8)
 
@@ -418,12 +418,13 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 880 | [Decoded String at Index](https://leetcode.com/problems/decoded-string-at-index/) | Medium | [Code](solutions/Stack/0880-decoded-string-at-index/Solution.java) |
 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Easy | [Code](solutions/Stack/1047-remove-all-adjacent-duplicates-in-string/Solution.java) |
 
-### String (19)
+### String (20)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | [Code](solutions/String/0008-string-to-integer-atoi/Solution.java) |
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | [Code](solutions/String/0058-length-of-last-word/Solution.java) |
+| 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | [Code](solutions/String/0412-fizz-buzz/Solution.java) |
 | 657 | [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) | Easy | [Code](solutions/String/0657-robot-return-to-origin/Solution.java) |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Easy | [Code](solutions/String/0796-rotate-string/Solution.java) |
 | 944 | [Delete Columns to Make Sorted](https://leetcode.com/problems/delete-columns-to-make-sorted/) | Easy | [Code](solutions/String/0944-delete-columns-to-make-sorted/Solution.java) |
