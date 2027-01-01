@@ -7,7 +7,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 ## Browse by topic
 
 <!-- index:start -->
-**340 problems archived** · 167 Easy · 144 Medium · 29 Hard
+**341 problems archived** · 168 Easy · 144 Medium · 29 Hard
 
 ### Array (8)
 
@@ -422,7 +422,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 880 | [Decoded String at Index](https://leetcode.com/problems/decoded-string-at-index/) | Medium | [Code](solutions/Stack/0880-decoded-string-at-index/Solution.java) |
 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Easy | [Code](solutions/Stack/1047-remove-all-adjacent-duplicates-in-string/Solution.java) |
 
-### String (20)
+### String (21)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
@@ -434,6 +434,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 944 | [Delete Columns to Make Sorted](https://leetcode.com/problems/delete-columns-to-make-sorted/) | Easy | [Code](solutions/String/0944-delete-columns-to-make-sorted/Solution.java) |
 | 1154 | [Day of the Year](https://leetcode.com/problems/day-of-the-year/) | Easy | [Code](solutions/String/1154-day-of-the-year/Solution.java) |
 | 1662 | [Check If Two String Arrays are Equivalent](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/) | Easy | [Code](solutions/String/1662-check-if-two-string-arrays-are-equivalent/Solution.java) |
+| 1816 | [Truncate Sentence](https://leetcode.com/problems/truncate-sentence/) | Easy | [Code](solutions/String/1816-truncate-sentence/Solution.java) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | [Code](solutions/String/1844-replace-all-digits-with-characters/Solution.java) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Easy | [Code](solutions/String/1967-number-of-strings-that-appear-as-substrings-in-word/Solution.java) |
 | 2213 | [Longest Substring of One Repeating Character](https://leetcode.com/problems/longest-substring-of-one-repeating-character/) | Hard | [Code](solutions/String/2213-longest-substring-of-one-repeating-character/Solution.java) |
