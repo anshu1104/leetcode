@@ -7,7 +7,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 ## Browse by topic
 
 <!-- index:start -->
-**339 problems archived** · 166 Easy · 144 Medium · 29 Hard
+**340 problems archived** · 167 Easy · 144 Medium · 29 Hard
 
 ### Array (8)
 
@@ -42,7 +42,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 1415 | [The k-th Lexicographical String of All Happy Strings of Length n](https://leetcode.com/problems/the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium | [Code](solutions/Backtracking/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/Solution.java) |
 | 3348 | [Smallest Divisible Digit Product II](https://leetcode.com/problems/smallest-divisible-digit-product-ii/) | Hard | [Code](solutions/Backtracking/3348-smallest-divisible-digit-product-ii/Solution.java) |
 
-### Binary Search (25)
+### Binary Search (26)
 
 | # | Question | Difficulty | Solution |
 |---:|:---|:---|:---|
@@ -51,6 +51,7 @@ I’ve solved **320+ problems** on LeetCode. This index counts only solutions sa
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [Code](solutions/Binary-Search/0035-search-insert-position/Solution.java) |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | [Code](solutions/Binary-Search/0069-sqrtx/Solution.java) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [Code](solutions/Binary-Search/0268-missing-number/Solution.java) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | [Code](solutions/Binary-Search/0278-first-bad-version/Solution.java) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | [Code](solutions/Binary-Search/0349-intersection-of-two-arrays/Solution.java) |
 | 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | [Code](solutions/Binary-Search/0350-intersection-of-two-arrays-ii/Solution.java) |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | [Code](solutions/Binary-Search/0367-valid-perfect-square/Solution.java) |
